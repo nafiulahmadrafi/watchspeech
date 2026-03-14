@@ -1,0 +1,38 @@
+
+# ── Web Framework ──────────────────────────────────────────────────────────
+fastapi==0.111.0
+# ── Scraper Engine v4.0 ────────────────────────────────────────────────────
+aiohttp==3.9.5
+beautifulsoup4==4.12.3
+feedparser==6.0.11
+lxml==5.2.2
+python-dateutil==2.9.0.post0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+httpx==0.27.0
+
+# ── Database ───────────────────────────────────────────────────────────────
+motor==3.4.0
+pymongo==4.7.3
+
+# ── AI / NLP ───────────────────────────────────────────────────────────────
+torch==2.3.0+cpu               # Use torch==2.3.0 if GPU available
+transformers==4.41.2
+sentencepiece==0.2.0
+accelerate==0.30.0
+
+# ── Config / Validation ────────────────────────────────────────────────────
+pydantic==2.7.4
+pydantic-settings==2.3.1
+python-dotenv==1.0.1
+
+# ── Scraper ────────────────────────────────────────────────────────────────
+playwright==1.44.0
+python-dateutil==2.9.0.post0
+
+# ── Utilities ──────────────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+slowapi==0.1.9
+loguru==0.7.2
+apscheduler==3.10.4
